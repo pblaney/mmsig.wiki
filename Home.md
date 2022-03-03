@@ -67,7 +67,7 @@ library(readr)
 
 signature_ref_cosmic_v3_2_hg38 <- read_delim(file = "~/Downloads/signature_ref_cosmic_v3_2_hg38.txt", delim = "\t", col_names = T)
 
-signature_ref_cosmic_v3_2_hg38 <- as.data.fram(signature_ref_cosmic_v3_2_hg38)
+signature_ref_cosmic_v3_2_hg38 <- as.data.frame(signature_ref_cosmic_v3_2_hg38)
 
 save(signature_ref_cosmic_v3_2_hg38, file = "~/Downloads/signature_ref_cosmic_v3_2_hg38.rda")
 ```
