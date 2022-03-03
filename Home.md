@@ -13,7 +13,7 @@ R Packages needed:
 * mmsig
 * readr
 
-First, using R/Rstudio, obtain the original signature reference data from the mmsig package
+### First, using R/Rstudio, obtain the original signature reference data from the mmsig package
 
 ```
 devtools::install_github(repo = "pblaney/mmsig")
@@ -26,7 +26,7 @@ data(signature_ref)
 write.table(x = signature_ref, file = "~/Downloads/signature_ref.txt", sep = "\t", col.names = T, row.names = F, quote = F)
 ```
 
-Next, using the command line in the same directory as the `signature_ref.txt` file from the previous step:
+### Next, using the command line in the same directory as the `signature_ref.txt` file from the previous step:
 
 1) Download the COSMIC mutational reference data file
 
@@ -58,8 +58,7 @@ paste <(cut -f 1-3 signature_ref.txt) <(cut -f 2-79 COSMIC_v3.2_SBS_GRCh38.sorte
 cut -f 1-5,8,14,15,22,28,45,71,82 COSMIC_v3.2_SBS_plus_MM1_GRCh38.sorted.txt > signature_ref_cosmic_v3_2_hg38.txt
 ```
 
-
-Finally, using R/Rstudio, read in the new `signature_ref_cosmic_v3_2_hg38.txt` file from the previous step and create an `.rda` file for easy use in the mmsig package
+### Finally, using R/Rstudio, read in the new `signature_ref_cosmic_v3_2_hg38.txt` file from the previous step and create an `.rda` file for easy use in the mmsig package
 
 ```
 options(scipen = 999)
