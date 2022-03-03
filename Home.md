@@ -1,4 +1,4 @@
-# Welcome to the mmsig wiki!
+Welcome to the mmsig wiki!
 
 ## Updated COSMIC Signature Reference Data
 Below is a description of the process used to generate the updated COSMIC v3.1 and v3.2 mutational signature reference data files for use with mmsig.
@@ -57,6 +57,7 @@ paste <(cut -f 1-3 signature_ref.txt) <(cut -f 2-79 COSMIC_v3.2_SBS_GRCh38.sorte
 ```
 cut -f 1-5,8,14,15,22,28,45,71,82 COSMIC_v3.2_SBS_plus_MM1_GRCh38.sorted.txt > signature_ref_cosmic_v3_2_hg38.txt
 ```
+
 
 Finally, using R/Rstudio, read in the new `signature_ref_cosmic_v3_2_hg38.txt` file from the previous step and create an `.rda` file for easy use in the mmsig package
 
