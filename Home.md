@@ -1,6 +1,6 @@
 Welcome to the mmsig wiki!
 
-## Updated COSMIC Signature Reference Data
+## Updated COSMIC Mutational Signature Reference Data
 Below is a description of the process used to generate the updated COSMIC v3.1 and v3.2 mutational signature reference data files for use with mmsig.
 
 The process involves basic R and bash commands.
